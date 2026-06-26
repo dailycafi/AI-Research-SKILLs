@@ -1,0 +1,7 @@
+interface:
+  display_name: "Biolib Material Brief"
+  short_description: "Write high-quality biolib document briefs"
+  default_prompt: "Use $biolib-material-brief to generate a reader-facing material brief from this source."
+
+policy:
+  allow_implicit_invocation: true
